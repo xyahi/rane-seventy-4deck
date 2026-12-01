@@ -1,0 +1,6 @@
+*.rbin
+*.app/
+.DS_Store
+.venv/
+__pycache__/
+state.json
